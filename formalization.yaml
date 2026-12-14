@@ -1,0 +1,56 @@
+version: "v0.4"
+project:
+  name: "A five-sixths exponent bound for odd perfect numbers"
+  description: >-
+    Every odd perfect number N with k distinct prime factors satisfies N^6 < 2^(5 * 4^k). This lowers the exponent coefficient from 7/8 in Taylor’s bound to 5/6.
+  authors: [Haowen Deng]
+  responsible_maintainers: [Haowen Deng]
+  license: Apache-2.0
+classification:
+  arxiv: [math.NT]
+  msc2020: ["11A25"]
+sources:
+  - title: "A five-sixths exponent bound for odd perfect numbers"
+    type: original-proof
+    relationship: other
+    note: See README for the argument and references. No priority claim.
+  - title: An Improved Doubly-Exponential Upper Bound for Odd Perfect Numbers
+    authors: [Bradley Arthur Taylor]
+    id: "https://zenodo.org/records/24949094"
+    relationship: background
+    note: We reuse and adapt MIT-licensed arithmetic and reduction code. See README and TAYLOR-LICENSE.
+related_formalizations: []
+status:
+  scope: >-
+    This is a necessary size bound in terms of the number of distinct prime divisors. It does not decide whether odd perfect numbers exist.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: other
+      models: ["GPT-6.3 Astra"]
+      tool_setup: Haowen Deng initiated and maintains this project. GPT-6.3 Astra produced the original project proof using Taylor’s work as detailed in the README. Codex assisted with migration, documentation and checking.
+      prompting_notes: Haowen Deng initiated the project.
+    - method: agent
+      models: ["GPT-6"]
+      framework: Codex
+      tool_setup: Lean module migration, target extraction, documentation and verification.
+      prompting_notes: Adapt the existing proof for Palomar.
+  spend_usd: not tracked
+  notes: Haowen Deng initiated and maintains this project. GPT-6.3 Astra produced the original project proof using Taylor’s work as detailed in the README. Codex assisted with migration, documentation and checking.
+fidelity:
+  divergences: "This is a necessary size bound in terms of the number of distinct prime divisors. It does not decide whether odd perfect numbers exist."
+review:
+  status: self-assessed
+  reviewers: []
+  notes: Machine checked locally. No external peer review claimed.
+alignment:
+  namespace: Nat.Perfect
+  statements:
+    - source: "A five-sixths exponent bound for odd perfect numbers"
+      lean: Nat.Perfect.odd_five_sixths
+      module: Solution
+      status: proved
+      note: "Every odd perfect number N with k distinct prime factors satisfies N^6 < 2^(5 * 4^k). This lowers the exponent coefficient from 7/8 in Taylor’s bound to 5/6."
+acknowledgements: Lean, Mathlib, and Bradley Arthur Taylor for the MIT-licensed upstream code.

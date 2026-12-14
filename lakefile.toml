@@ -1,0 +1,48 @@
+name = "OddPerfectBound"
+version = "1.0.0"
+defaultTargets = ["Challenge", "Solution"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.35.0-rc2"
+
+[[lean_lib]]
+name = "Foundation"
+
+[[lean_lib]]
+name = "PhaseAmplification"
+
+[[lean_lib]]
+name = "Crossing"
+
+[[lean_lib]]
+name = "Reduction"
+
+[[lean_lib]]
+name = "PairBase"
+
+[[lean_lib]]
+name = "Narrow"
+
+[[lean_lib]]
+name = "Wide"
+
+[[lean_lib]]
+name = "Split"
+
+[[lean_lib]]
+name = "Link"
+
+[[lean_lib]]
+name = "Assemble"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
