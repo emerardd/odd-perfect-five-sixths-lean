@@ -19,7 +19,15 @@ sources:
     id: "https://zenodo.org/records/24949094"
     relationship: background
     note: We reuse and adapt MIT-licensed arithmetic and reduction code. See README and TAYLOR-LICENSE.
-related_formalizations: []
+related_formalizations:
+  - id: "https://github.com/batchatco/opn-dickson-nielsen/tree/763fd5e2d5e04290d50d785d6fc3dbeeb57efa22/lean"
+    relationship: builds-on
+    note: >-
+      Bradley Arthur Taylor's MIT-licensed Lean development supplies Foundation
+      and PhaseAmplification. Crossing extracts part of DicksonNielsen with a
+      compatibility change. Reduction adapts the terminal case split.
+      The new two-component estimate yields 5/6 without assuming the 7/8
+      theorem. The upstream notice is preserved in TAYLOR-LICENSE.
 status:
   scope: >-
     This is a necessary size bound in terms of the number of distinct prime divisors. It does not decide whether odd perfect numbers exist.
